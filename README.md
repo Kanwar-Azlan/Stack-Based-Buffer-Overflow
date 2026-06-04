@@ -40,9 +40,9 @@ To securely simulate the attack inside a local private network, we utilize a vir
 1. Open **VMware** and navigate to the Network Adapter settings for both the **Kali Linux** and **Ubuntu** VMs.
 2. Change the network connection profile from `NAT` to **Host-Only: A private network shared with the host** to isolate target traffic.
 3. Power on both machines and verify cross-connectivity using the `ping` utility:
-   # From Kali to Ubuntu
+   ### From Kali to Ubuntu
    ping 192.168.210.128
-   # From Ubuntu to Kali
+   ### From Ubuntu to Kali
    ping 192.168.210.129
 
 ---
@@ -53,6 +53,6 @@ Follow these exact steps on the Victim Machine (Ubuntu VM) to prepare the enviro
 ### 1. Install Required System Dependencies
 Execute the following to install necessary compilation binaries, development headers, and network libraries required by GMT:
 
-'''bash
-sudo apt update
-sudo apt install build-essential cmake libcurl4-gnutls-dev libnetcdf-dev gdb -y
+   '''bash
+   sudo apt update
+   sudo apt install build-essential cmake libcurl4-gnutls-dev libnetcdf-dev gdb -y

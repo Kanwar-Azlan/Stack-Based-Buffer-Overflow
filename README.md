@@ -52,6 +52,6 @@ Follow these exact steps on the Victim Machine (Ubuntu VM) to prepare the enviro
 
 ### 1. Install Required System Dependencies
 Execute the following to install necessary compilation binaries, development headers, and network libraries required by GMT:
-sudo apt update
-  
-sudo apt install build-essential cmake libcurl4-gnutls-dev libnetcdf-dev gdb -y
+
+'sudo apt update'
+'sudo apt install build-essential cmake libcurl4-gnutls-dev libnetcdf-dev gdb -y'
